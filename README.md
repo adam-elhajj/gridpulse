@@ -1,6 +1,6 @@
 # GridPulse: Autonomous EVSE Monitoring & Fault Mitigation System
 
-**GridPulse** is a high-availability telemetry monitoring and autonomous fault-mitigation framework designed for Electric Vehicle Supply Equipment (EVSE). Built as a decoupled, multi-process distributed system, GridPulse simulates real-world charging hardware, analyzes telemetry data for thermal anomalies, and executes automated safety protocols to ensure grid stability and infrastructure longevity.
+**GridPulse** is a telemetry monitoring and fault-mitigation project for Electric Vehicle Supply Equipment (EVSE). Built as a decoupled, multi-process system, GridPulse simulates real-world charging hardware, analyzes telemetry data for thermal anomalies, and runs automated safety routines. No measured results are on record.
 
 ## 🎯 Engineering Objectives
 In modern EV charging networks, hardware failures caused by thermal runaway and voltage surges result in significant operational downtime. GridPulse was engineered to:
@@ -47,6 +47,6 @@ The current implementation serves as a functional MVP. Future iterations will fo
 * **Predictive Maintenance:** Integrating time-series machine learning models to predict component failure before threshold breaches occur.
 
 ---
-*Developed for high-scale electrical infrastructure monitoring.*
+*Built for monitoring electrical infrastructure.*
    
       
