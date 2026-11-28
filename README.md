@@ -6,15 +6,15 @@
 In modern EV charging networks, hardware failures caused by thermal runaway and voltage surges result in significant operational downtime. GridPulse was engineered to:
 
 * **Decouple Data Production & Consumption:** Ensure the simulator remains independent from the decision-making agent.
-* **Implement Autonomous Fault-Detection:** Utilize an AI-driven agent to move from "reactive monitoring" to "proactive mitigation."
+* **Implement Autonomous Fault-Detection:** Utilize telemetry monitoring to move from "reactive monitoring" to "proactive mitigation."
 * **Real-time Visualization:** Provide situational awareness for operators via a live-streamed dashboard.
 
 ## 🏗 System Architecture
-The system employs a producer-consumer model to maximize scalability and fault isolation:
+The system employs a producer-consumer model to handle more stations and fault isolation:
 
 | Component | Technology | Responsibility |
 | :--- | :--- | :--- |
-| **Data Simulator** | Python/TinyDB | Generates high-fidelity electrical telemetry (Voltage/Current/Temp). |
+| **Data Simulator** | Python/TinyDB | Generates simulated electrical telemetry (Voltage/Current/Temp). |
 | **Logic Agent** | Python | Analyzes data streams, identifies threshold breaches, and triggers relay logic. |
 | **Dashboard** | Streamlit | Real-time diagnostic interface for system health monitoring. |
 
